@@ -1,0 +1,34 @@
+[
+  {
+    "id": "91f0325f-ee7a-48e8-8304-e44ba58e5afe",
+    "honesty_score": 69,
+    "verdict": "Suspicious",
+    "text_preview": "About the job Job Location (Short): Atlanta, Georgia-USA | Houston, Texas-USA | Madison, Alabama-USA  Workplace Type: Re",
+    "detected_title": "Workplace Type: Remote",
+    "analyzed_at": "2026-04-14T00:50:34.690799Z"
+  },
+  {
+    "id": "0dac3d7f-bb56-46fd-a975-1027b98e1fa2",
+    "honesty_score": 63,
+    "verdict": "Suspicious",
+    "text_preview": "About the job Do you have a passion for SQL and a thirst for learning? Do you want to work with some of the most cutting",
+    "detected_title": "Here\u2019s What You Need To Qualify",
+    "analyzed_at": "2026-04-14T00:49:35.174509Z"
+  },
+  {
+    "id": "72331ee3-986f-46ff-9664-bf5b964fc865",
+    "honesty_score": 49,
+    "verdict": "Misleading",
+    "text_preview": "Full Stack Rockstar Developer  Compensation: competitive salary commensurate with experience  We are a fast-paced startu",
+    "detected_title": "Full Stack Rockstar Developer",
+    "analyzed_at": "2026-04-14T00:48:33.970553Z"
+  },
+  {
+    "id": "6872a69d-64d2-482c-ab52-0df927cbf97e",
+    "honesty_score": 100,
+    "verdict": "Trustworthy",
+    "text_preview": "Senior Backend Engineer  Salary: $130,000 \u2013 $155,000 per year  About the role: We are looking for a Senior Backend Engin",
+    "detected_title": "Senior Backend Engineer",
+    "analyzed_at": "2026-04-14T00:47:56.827420Z"
+  }
+]

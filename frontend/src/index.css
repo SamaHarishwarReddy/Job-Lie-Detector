@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f5f1ea;
+    color: #0f0e0d;
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  /* Grain overlay on body */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.5;
+  }
+}
+
+@layer components {
+  .flag-highlight-vague {
+    background-color: rgba(251, 191, 36, 0.25);
+    border-bottom: 2px solid rgba(251, 191, 36, 0.7);
+    border-radius: 2px;
+    cursor: help;
+  }
+  .flag-highlight-manipulation {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-bottom: 2px solid rgba(239, 68, 68, 0.6);
+    border-radius: 2px;
+    cursor: help;
+  }
+  .flag-highlight-red_flag {
+    background-color: rgba(220, 38, 38, 0.12);
+    border-bottom: 2px solid rgba(200, 56, 42, 0.7);
+    border-radius: 2px;
+    cursor: help;
+  }
+  .flag-highlight-salary_vague {
+    background-color: rgba(249, 115, 22, 0.15);
+    border-bottom: 2px solid rgba(249, 115, 22, 0.6);
+    border-radius: 2px;
+    cursor: help;
+  }
+  .flag-highlight-title_mismatch,
+  .flag-highlight-scope_creep {
+    background-color: rgba(139, 90, 0, 0.1);
+    border-bottom: 2px solid rgba(139, 90, 0, 0.5);
+    border-radius: 2px;
+    cursor: help;
+  }
+  .flag-highlight-positive_signal {
+    background-color: rgba(26, 107, 60, 0.12);
+    border-bottom: 2px solid rgba(26, 107, 60, 0.5);
+    border-radius: 2px;
+    cursor: help;
+  }
+  .flag-highlight-salary_good {
+    background-color: rgba(26, 107, 60, 0.15);
+    border-bottom: 2px solid rgba(26, 107, 60, 0.6);
+    border-radius: 2px;
+    cursor: help;
+  }
+
+  .rule-line {
+    border: none;
+    border-top: 1px solid #3a3733;
+    margin: 0;
+  }
+
+  .rule-line-light {
+    border: none;
+    border-top: 1px solid rgba(58,55,51,0.2);
+    margin: 0;
+  }
+
+  .newspaper-column {
+    column-count: 2;
+    column-gap: 2rem;
+    column-rule: 1px solid rgba(58,55,51,0.2);
+  }
+
+  @media (max-width: 768px) {
+    .newspaper-column {
+      column-count: 1;
+    }
+  }
+}
